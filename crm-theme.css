@@ -1,0 +1,2 @@
+:root{--bg:#f6f5f3;--side:#141312;--card:#fff;--card2:#ecebe7;--line:rgba(30,28,26,.09);--tx:#1c1b1a;--tx2:#3a3835;--mut:#7a766f;--acc:#1c1b1a;--acc2:#8f7f6a;--accTx:#fff;--in:#fff;--scheme:light}
+.side #nav a{color:#cfc9c0}.side #nav a.on{background:rgba(255,255,255,.1);color:#fff}.side .logo b{color:#fff;font-family:'Instrument Serif',serif;font-size:22px;letter-spacing:.06em}.side .logo small{color:#d9cbb6}.side-f>*{color:#cfc9c0;border-color:rgba(255,255,255,.14)}
